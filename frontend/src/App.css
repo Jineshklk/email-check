@@ -1,0 +1,141 @@
+/* Full background setup */
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  background: url("./assets/background-img.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Add dark gradient overlay for better contrast */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.5), rgba(15, 15, 40, 0.6));
+  backdrop-filter: blur(4px);
+}
+
+/* Glass-like content card */
+.content-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+/* Heading */
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+/* Textarea */
+.text-area {
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 16px;
+  resize: none;
+  transition: 0.3s;
+}
+
+.text-area:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+  outline: none;
+}
+
+/* Predict button */
+.predict-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #007bff, #00bcd4);
+  border: none;
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.predict-btn:hover {
+  background: linear-gradient(90deg, #0056b3, #0097a7);
+  transform: translateY(-2px);
+}
+
+.predict-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Result section */
+.result-box {
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 25px;
+  text-align: left;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.result-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.predicted {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.probabilities {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.prob-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+.prob-class {
+  color: #444;
+}
+
+.prob-value {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
